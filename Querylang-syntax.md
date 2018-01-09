@@ -1,0 +1,1 @@
+from:(importTime-date),(creationTime-date),(lastAccessTime-date)/any;to:(importTime-date),(creationTime-date),(lastAccessTime-date)/any;regex:(title-regex),(tags-regex),(hashcode-regex)/any;wordHistogam:(word-occurrences)...;
